@@ -18,8 +18,8 @@ export const cv = {
     'across fintech, iGaming, banking, and retail. Deep in the Microsoft stack ' +
     '(.NET / C#) with a strong React/TypeScript front-end practice and a test-driven ' +
     'approach. Currently building complex web applications remotely for Kaizen ' +
-    'Ticketing (London) and, as founder of Jezda Solutions, an entire modular ERP ' +
-    'platform, cross-platform POS, and e-commerce suite.',
+    'Ticketing (London) and, as founder of Jezda Solutions, a modular ERP ' +
+    '(.NET API + React app in one monorepo), a cross-platform POS and an e-commerce suite.',
   skills: [
     { group: 'Backend', items: 'C#, .NET / ASP.NET Core, EF Core, CQRS, Web API, REST' },
     { group: 'Frontend', items: 'React, Angular, TypeScript, JavaScript, Tailwind CSS, HTML/CSS' },
@@ -94,14 +94,9 @@ export const cv = {
   ],
   projects: [
     {
-      name: 'Jezda Platform',
-      tech: '.NET 10 · FastEndpoints · PostgreSQL · EF Core · CQRS · Hangfire',
-      desc: 'Modular-monolith ERP unifying identity, HR, tasks, commerce/retail, accounting, finance, CRM and notifications behind one Web API.',
-    },
-    {
-      name: 'SERP',
-      tech: 'React 19 · TypeScript · Vite · Tailwind · SignalR',
-      desc: 'Unified React SPA front end for the platform, with shared auth, permissions and real-time notifications.',
+      name: 'Jezda ERP',
+      tech: '.NET 10 · FastEndpoints · EF Core · CQRS · PostgreSQL · React 19 · TypeScript · Vite · Tailwind · SignalR',
+      desc: 'Monorepo ERP: a 10-module .NET modular-monolith API (HR, tasks, commerce, accounting, finance, CRM, delivery, notifications) and the SERP React web app, with shared contracts generated from OpenAPI.',
     },
     {
       name: 'Jezda POS',
@@ -110,8 +105,8 @@ export const cv = {
     },
     {
       name: 'Golub',
-      tech: '.NET 9 · FastEndpoints · PostgreSQL · MIT',
-      desc: 'Open-source smart email relay that stacks multiple providers’ free tiers with priority rotation, quota tracking and audit logging.',
+      tech: '.NET 10 · FastEndpoints · PostgreSQL · Docker',
+      desc: 'Email relay for all company apps. It stacks several providers’ free tiers with priority rotation, quota tracking and audit logging.',
     },
     {
       name: 'Jezda Common Libs',
@@ -120,13 +115,13 @@ export const cv = {
     },
     {
       name: 'PriceRadar',
-      tech: 'Node.js · Docker',
-      desc: 'Retail price-intelligence scraper harvesting products, barcodes and images from 23 Serbian chains via a stealth browser.',
+      tech: 'Node.js · Patchright · Docker',
+      desc: 'Retail price-intelligence scraper harvesting products, barcodes and images from 23 Serbian chains via a stealth browser, feeding the ERP.',
     },
     {
       name: 'Storefronts',
-      tech: 'Next.js · React · TypeScript · Stripe',
-      desc: 'E-commerce fronts on the platform’s commerce API (ASIX, Wearify, Bon Appetit) plus reusable shop templates.',
+      tech: 'Next.js 16 · React 19 · TypeScript',
+      desc: 'E-commerce fronts on the ERP commerce API (CUTLINE, Bon Appetit) plus a generic webshop template.',
     },
     {
       name: 'Sports Almanac',
