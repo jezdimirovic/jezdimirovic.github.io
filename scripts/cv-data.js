@@ -22,7 +22,7 @@ export const cv = {
     '(.NET API + React app in one monorepo), a cross-platform POS and an e-commerce suite.',
   skills: [
     { group: 'Backend', items: 'C#, .NET / ASP.NET Core, EF Core, CQRS, Web API, REST' },
-    { group: 'Frontend', items: 'React, Angular, TypeScript, JavaScript, Tailwind CSS, HTML/CSS' },
+    { group: 'Frontend & Mobile', items: 'React, Angular, TypeScript, JavaScript, Tailwind CSS, HTML/CSS, Flutter, Xamarin' },
     { group: 'Data', items: 'PostgreSQL, MS SQL Server, Redis, Firebase' },
     { group: 'Practices & DevOps', items: 'TDD (NUnit/xUnit), Docker, Git, CI/CD, Agile' },
   ],
@@ -104,11 +104,6 @@ export const cv = {
       desc: 'Cross-platform (Windows + Android) point-of-sale with retail & HoReCa modes, fiscal receipts, inventory and loyalty.',
     },
     {
-      name: 'Golub',
-      tech: '.NET 10 · FastEndpoints · PostgreSQL · Docker',
-      desc: 'Email relay for all company apps. It stacks several providers’ free tiers with priority rotation, quota tracking and audit logging.',
-    },
-    {
       name: 'Jezda Common Libs',
       tech: '.NET 10 · NuGet',
       desc: 'Published reusable .NET libraries (domain, data access, integrations) underpinning the platform.',
@@ -117,16 +112,6 @@ export const cv = {
       name: 'PriceRadar',
       tech: 'Node.js · Patchright · Docker',
       desc: 'Retail price-intelligence scraper harvesting products, barcodes and images from 23 Serbian chains via a stealth browser, feeding the ERP.',
-    },
-    {
-      name: 'Storefronts',
-      tech: 'Next.js 16 · React 19 · TypeScript',
-      desc: 'E-commerce fronts on the ERP commerce API (CUTLINE, Bon Appetit) plus a generic webshop template.',
-    },
-    {
-      name: 'Sports Almanac',
-      tech: 'Python · FastAPI · PostgreSQL',
-      desc: 'Personal tool that crawls bookmaker odds for prematch analysis and cross-market comparison.',
     },
   ],
   education: {
